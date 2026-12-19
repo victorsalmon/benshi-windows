@@ -1,0 +1,1814 @@
+[
+  {
+    "category": "idiom",
+    "term": "顔を立てる",
+    "check": "preserve dignity",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "顔を潰す",
+    "check": "disgrace someone",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "顔が広い",
+    "check": "well connected",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "顔が利く",
+    "check": "influential",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "顔を出す",
+    "check": "visit or appear",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "面目ない",
+    "check": "ashamed or apologetic",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "頭が上がらない",
+    "check": "feel indebted",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "頭に来る",
+    "check": "get angry",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "頭を下げる",
+    "check": "bow or apologize",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "頭を冷やす",
+    "check": "calm down",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "腹を割る",
+    "check": "speak frankly",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "腹が立つ",
+    "check": "resent",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "腹を括る",
+    "check": "resolve oneself",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "腹に据えかねる",
+    "check": "cannot stomach",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "腹を探る",
+    "check": "probe intentions",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "胸を張る",
+    "check": "act proudly",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "胸を貸す",
+    "check": "coach a junior",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "胸をなで下ろす",
+    "check": "feel relieved",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "首が飛ぶ",
+    "check": "dismissal or execution",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "首を切る",
+    "check": "dismiss or behead",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "首を突っ込む",
+    "check": "meddle",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手を打つ",
+    "check": "agree or act",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手を引く",
+    "check": "withdraw",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手を切る",
+    "check": "break ties",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手を貸す",
+    "check": "assist",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手を焼く",
+    "check": "struggle to manage",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手に負えない",
+    "check": "unmanageable",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手が早い",
+    "check": "quick to act or make advances",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手を回す",
+    "check": "arrange behind scenes",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "手に入れる",
+    "check": "acquire",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "足を洗う",
+    "check": "leave an occupation or vice",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "足を引っ張る",
+    "check": "obstruct or physically pull",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "足がつく",
+    "check": "leave a trace",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "足元を見る",
+    "check": "exploit weakness",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "足を運ぶ",
+    "check": "visit",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "目をつぶる",
+    "check": "overlook or close eyes",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "目に余る",
+    "check": "intolerable",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "目がない",
+    "check": "weakness for something",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "目をかける",
+    "check": "favor",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "目を盗む",
+    "check": "evade notice",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "口が軽い",
+    "check": "indiscreet",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "口が堅い",
+    "check": "discreet",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "口を利く",
+    "check": "speak or intercede",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "口を出す",
+    "check": "interfere",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "口を割る",
+    "check": "confess",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "口裏を合わせる",
+    "check": "coordinate stories",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "耳を貸す",
+    "check": "listen",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "耳が痛い",
+    "check": "criticism hits home",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "鼻が高い",
+    "check": "proud",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "鼻にかける",
+    "check": "boast",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "骨を折る",
+    "check": "take pains",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "骨が折れる",
+    "check": "require effort",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "肩を持つ",
+    "check": "side with",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "肩身が狭い",
+    "check": "feel ashamed",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "水に流す",
+    "check": "forgive",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "水を差す",
+    "check": "spoil the mood",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "油を売る",
+    "check": "idle",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "油を絞る",
+    "check": "scold",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "花を持たせる",
+    "check": "let another take credit",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "一肌脱ぐ",
+    "check": "lend help",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "虫が好かない",
+    "check": "dislike instinctively",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "虫の居所",
+    "check": "mood or temper",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気が利く",
+    "check": "considerate",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気に障る",
+    "check": "offend",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気を遣う",
+    "check": "be considerate",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気を落とす",
+    "check": "lose heart",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気が進まない",
+    "check": "reluctant",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気が置けない",
+    "check": "comfortable with",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気が済む",
+    "check": "be satisfied",
+    "weight": 20
+  },
+  {
+    "category": "idiom",
+    "term": "気の毒",
+    "check": "pitiable or sorry",
+    "weight": 20
+  },
+  {
+    "category": "period",
+    "term": "拙者",
+    "check": "historical first person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "手前",
+    "check": "first person or hostile address",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "それがし",
+    "check": "humble first person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "わし",
+    "check": "older first person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "あっし",
+    "check": "informal first person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "おいら",
+    "check": "informal first person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "あたくし",
+    "check": "polite first person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "おぬし",
+    "check": "familiar second person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "貴様",
+    "check": "historically variable address",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "そなた",
+    "check": "second person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "其方",
+    "check": "direction or pronoun",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "お主",
+    "check": "familiar second person",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "そち",
+    "check": "second person from superior",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "ござる",
+    "check": "polite copula",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "候文",
+    "check": "formal written register",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "いたす",
+    "check": "humble action",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "仕る",
+    "check": "humble action",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "存じる",
+    "check": "humble knowing",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "申す",
+    "check": "humble speaking",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "参る",
+    "check": "humble motion or defeat",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "伺う",
+    "check": "humble visit or inquiry",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "致し方ない",
+    "check": "unavoidable",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "かたじけない",
+    "check": "gratitude or shame",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "面目次第",
+    "check": "apology or honor",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "ご免",
+    "check": "permission or apology",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "御意",
+    "check": "assent to superior",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "恐れ入る",
+    "check": "gratitude or apology",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "お控え",
+    "check": "ritual greeting or wait",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "お暇",
+    "check": "leave or dismissal",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "暇を出す",
+    "check": "dismiss or grant leave",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "御用",
+    "check": "arrest call or official business",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "奉行",
+    "check": "magistrate",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "与力",
+    "check": "subordinate official",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "同心",
+    "check": "constable or solidarity",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "岡っ引き",
+    "check": "investigative assistant",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "目明し",
+    "check": "local investigator",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "お白洲",
+    "check": "magistrate hearing",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "町方",
+    "check": "town authorities",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "御公儀",
+    "check": "shogunate or authority",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "御触れ",
+    "check": "official proclamation",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "御法度",
+    "check": "prohibition",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "切腹",
+    "check": "ritual suicide",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "腹を切る",
+    "check": "take responsibility or suicide",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "仇討",
+    "check": "revenge",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "無礼討",
+    "check": "summary killing",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "浪人",
+    "check": "masterless samurai or student",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "武家",
+    "check": "warrior household",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "家来",
+    "check": "retainer",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "家臣",
+    "check": "vassal",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "藩主",
+    "check": "domain lord",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "大名",
+    "check": "feudal lord",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "旗本",
+    "check": "direct retainer",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "御家人",
+    "check": "shogunal retainer",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "江戸詰",
+    "check": "assignment in Edo",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "参勤",
+    "check": "alternate attendance",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "駕籠",
+    "check": "palanquin",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "人力車",
+    "check": "rickshaw",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "車夫",
+    "check": "rickshaw puller",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "飛脚",
+    "check": "courier",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "番頭",
+    "check": "senior clerk",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "手代",
+    "check": "shop clerk",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "丁稚",
+    "check": "apprentice",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "小僧",
+    "check": "apprentice or boy",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "奉公",
+    "check": "service in a household",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "年季",
+    "check": "contracted term or experience",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "女中",
+    "check": "domestic worker",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "下男",
+    "check": "male servant",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "仲居",
+    "check": "inn attendant",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "女将",
+    "check": "proprietress",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "芸者",
+    "check": "professional entertainer",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "花魁",
+    "check": "high ranking courtesan",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "遊郭",
+    "check": "licensed pleasure quarter",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "長屋",
+    "check": "row house",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "大家",
+    "check": "landlord or authority",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "店賃",
+    "check": "rent",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "家賃",
+    "check": "rent",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "質屋",
+    "check": "pawn shop",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "暖簾",
+    "check": "curtain or reputation",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "勘定",
+    "check": "bill or calculation",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "掛け売り",
+    "check": "sale on credit",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "借金",
+    "check": "debt",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "前借",
+    "check": "advance payment",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "身請け",
+    "check": "redeem service contract",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "縁談",
+    "check": "marriage proposal",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "見合い",
+    "check": "arranged introduction",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "養子",
+    "check": "adopted child",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "婿養子",
+    "check": "adopted son in law",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "駆け落ち",
+    "check": "elopement",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "心中",
+    "check": "inner feelings or joint suicide",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "仏",
+    "check": "deceased or Buddha",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "通夜",
+    "check": "wake",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "葬式",
+    "check": "funeral",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "供養",
+    "check": "memorial rites",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "和尚",
+    "check": "Buddhist priest",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "坊主",
+    "check": "monk or boy",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "南無",
+    "check": "invocation",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "彼岸",
+    "check": "equinox or other shore",
+    "weight": 17
+  },
+  {
+    "category": "period",
+    "term": "成仏",
+    "check": "rest in peace",
+    "weight": 17
+  },
+  {
+    "category": "relationship",
+    "term": "旦那",
+    "check": "husband or patron or master",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "奥様",
+    "check": "wife or lady of house",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "おかみさん",
+    "check": "wife or proprietress",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "お嬢さん",
+    "check": "daughter or young woman",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "坊っちゃん",
+    "check": "son or young master",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "若旦那",
+    "check": "young master",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "親分",
+    "check": "boss or patron",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "子分",
+    "check": "follower",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "兄貴",
+    "check": "older brother or senior",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "姉御",
+    "check": "older woman or boss",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "親父",
+    "check": "father or older man",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "お袋",
+    "check": "mother",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "せがれ",
+    "check": "son or young man",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "ご子息",
+    "check": "respected son",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "令嬢",
+    "check": "daughter",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "御前",
+    "check": "honorific or pronoun",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "先生",
+    "check": "teacher or respected professional",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "師匠",
+    "check": "master or mentor",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "先輩",
+    "check": "senior colleague",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "後輩",
+    "check": "junior colleague",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "おじさん",
+    "check": "uncle or older man",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "おばさん",
+    "check": "aunt or older woman",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "兄さん",
+    "check": "brother or familiar male",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "姉さん",
+    "check": "sister or familiar female",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "お父さん",
+    "check": "father or husband",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "お母さん",
+    "check": "mother or wife",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "ご主人",
+    "check": "husband or employer",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "主人",
+    "check": "husband or master",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "お上",
+    "check": "authorities",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "殿",
+    "check": "honorific",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "様",
+    "check": "honorific or manner",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "ちゃん",
+    "check": "familiar address",
+    "weight": 15
+  },
+  {
+    "category": "relationship",
+    "term": "さん",
+    "check": "polite address",
+    "weight": 15
+  },
+  {
+    "category": "polarity",
+    "term": "ないことはない",
+    "check": "qualified possibility",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "なくはない",
+    "check": "limited possibility",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ないわけではない",
+    "check": "qualified affirmation",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ないわけじゃない",
+    "check": "qualified affirmation",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ないでもない",
+    "check": "weak affirmation",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ずにはいられない",
+    "check": "cannot help doing",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ざるを得ない",
+    "check": "forced to act",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "わけにはいかない",
+    "check": "cannot reasonably do",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "わけがない",
+    "check": "impossible",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "はずがない",
+    "check": "impossible",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "とは限らない",
+    "check": "not necessarily",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "とは言えない",
+    "check": "cannot say",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ないといけない",
+    "check": "must",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "なければならない",
+    "check": "must",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "なくちゃ",
+    "check": "obligation or condition",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "なきゃ",
+    "check": "obligation or condition",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "なくてもいい",
+    "check": "unnecessary",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "てはいけない",
+    "check": "prohibition",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ちゃいけ",
+    "check": "prohibition",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "じゃいけ",
+    "check": "prohibition",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "かもしれ",
+    "check": "uncertainty",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "に違いない",
+    "check": "strong inference",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ものか",
+    "check": "rhetorical rejection",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "もんか",
+    "check": "rhetorical rejection",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "じゃないか",
+    "check": "assertion or question",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ではないか",
+    "check": "assertion or question",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "まい",
+    "check": "negative intention or guess",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "ずじまい",
+    "check": "ended without doing",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "どころか",
+    "check": "contrary emphasis",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "しかない",
+    "check": "only option",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "だけじゃない",
+    "check": "not only",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "決して",
+    "check": "emphatic negative",
+    "weight": 25
+  },
+  {
+    "category": "polarity",
+    "term": "まさか",
+    "check": "disbelief",
+    "weight": 25
+  },
+  {
+    "category": "speech",
+    "term": "ちょっと",
+    "check": "hesitation or quantity",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "結構です",
+    "check": "refusal or acceptance",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "いいです",
+    "check": "refusal or consent",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "遠慮",
+    "check": "indirect refusal or restraint",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "考えておく",
+    "check": "defer decision",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "お構いなく",
+    "check": "decline hospitality",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "すみません",
+    "check": "apology or thanks",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "お世話",
+    "check": "obligation or thanks",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "ご苦労",
+    "check": "acknowledgment from superior",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "お疲れ",
+    "check": "appreciation or fatigue",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "お邪魔",
+    "check": "visiting formula",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "よろしく",
+    "check": "request or regards",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "いただき",
+    "check": "receive or humble eating",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "くださ",
+    "check": "superior gives or requests",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "てもら",
+    "check": "beneficiary of action",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "てくれ",
+    "check": "favor to speaker",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "てやる",
+    "check": "act for another",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "させられ",
+    "check": "forced action",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "させて",
+    "check": "permission or causative",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "そうだ",
+    "check": "hearsay or appearance",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "らしい",
+    "check": "report or typicality",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "と言った",
+    "check": "quotation attribution",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "って言",
+    "check": "quotation attribution",
+    "weight": 18
+  },
+  {
+    "category": "speech",
+    "term": "おっしゃ",
+    "check": "respected speaker",
+    "weight": 18
+  },
+  {
+    "category": "dialect",
+    "term": "やない",
+    "check": "Kansai negative or challenge",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "あかん",
+    "check": "prohibited or impossible",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "ほんま",
+    "check": "really",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "おおきに",
+    "check": "thanks",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "せや",
+    "check": "agreement",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "どない",
+    "check": "how or what should be done",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "しとる",
+    "check": "ongoing action",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "しもうた",
+    "check": "regret or completion",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "わからへん",
+    "check": "do not know",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "でっしゃろ",
+    "check": "tentative agreement",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "やろか",
+    "check": "guess or proposal",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "やで",
+    "check": "assertion",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "だべ",
+    "check": "conjecture",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "だっぺ",
+    "check": "conjecture",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "ねえか",
+    "check": "colloquial question",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "じゃねえ",
+    "check": "negation or challenge",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "たくねえ",
+    "check": "negative desire",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "しねえ",
+    "check": "negative action",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "てめえ",
+    "check": "hostile address",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "おめえ",
+    "check": "second person",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "べらぼう",
+    "check": "insult or excess",
+    "weight": 16
+  },
+  {
+    "category": "dialect",
+    "term": "ちくしょう",
+    "check": "exasperation",
+    "weight": 16
+  },
+  {
+    "category": "homophone",
+    "term": "洗濯",
+    "check": "washing or choosing",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "選択",
+    "check": "choosing or washing",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "真珠",
+    "check": "pearl or misheard joint suicide",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "大谷",
+    "check": "surname or misheard landlord",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "出生",
+    "check": "birth or misheard promotion",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "出世",
+    "check": "advancement or worldly success",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "意外",
+    "check": "unexpected",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "以外",
+    "check": "except",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "贔屓",
+    "check": "favoritism or patronage",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "卑怯",
+    "check": "cowardice or misheard favoritism",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "公開",
+    "check": "public release",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "後悔",
+    "check": "regret",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "公演",
+    "check": "performance",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "講演",
+    "check": "lecture",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "公園",
+    "check": "park",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "橋",
+    "check": "bridge",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "箸",
+    "check": "chopsticks",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "神",
+    "check": "deity",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "紙",
+    "check": "paper",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "髪",
+    "check": "hair",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "雨",
+    "check": "rain",
+    "weight": 22
+  },
+  {
+    "category": "homophone",
+    "term": "飴",
+    "check": "candy",
+    "weight": 22
+  }
+]

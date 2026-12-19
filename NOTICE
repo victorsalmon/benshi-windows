@@ -1,0 +1,15 @@
+Benshi for Windows
+Copyright 2026 Victor Salmon
+
+Benshi source is licensed under Apache-2.0. Dependencies keep their own licences.
+The installer assembles third-party software from independently published archives.
+Review the licences, notices and redistribution obligations before distributing binaries.
+
+Node.js and node-llama-cpp (MIT), llama.cpp (MIT), kuromoji.js (Apache-2.0)
+and WanaKana (MIT). See node/LICENSE and individual node_modules packages.
+CPython (PSF) and bundled libraries including NumPy (BSD) and sherpa-onnx
+(Apache-2.0). See python/LICENSE.txt and site-packages distribution notices.
+Whisper.cpp (MIT) https://github.com/ggml-org/whisper.cpp/tree/v1.8.3
+FFmpeg LGPL build from https://github.com/FFmpeg-Builds/FFmpeg-Builds
+See media/LICENSE.txt and packaging/runtime.ps1 for the exact build.
+Model licences are separate. No model weights are included.

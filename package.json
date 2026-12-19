@@ -1,0 +1,2 @@
+{"name":"benshi-windows","version":"0.2.0","private":true,"dependencies":{"node-llama-cpp":"3.22.4","@node-llama-cpp/win-x64":"3.22.4","kuromoji":"0.1.2","wanakana":"5.3.1"},"scripts":{"test":"node --test src/*.test.mjs"}}
+

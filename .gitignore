@@ -1,0 +1,11 @@
+.cache/
+out/
+node_modules/
+*.pfx
+*.key
+*.pem
+*.env
+__pycache__/
+*.gguf
+*.onnx
+*.bin

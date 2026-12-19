@@ -1,0 +1,21 @@
+$ErrorActionPreference='Stop'
+Set-Location "$PSScriptRoot/.."
+$base=(Get-Location).Path
+if(!(Test-Path 'out/app')){& ./packaging/runtime.ps1}
+$csc="$env:windir\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+$out="$base\out\app"
+& $csc /nologo /target:winexe /optimize+ /platform:x64 /reference:System.Net.Http.dll /resource:src\models.txt,weights /out:out\app\Benshi.exe (Get-ChildItem src/*.cs).FullName
+if($LASTEXITCODE){throw 'App compilation failed'}
+Get-ChildItem src -Filter '*.mjs'|Where-Object Name -notlike '*.test.mjs'|Copy-Item -Destination $out
+Copy-Item src/patterns.json,src/second-ear.py,LICENSE,NOTICE,MODEL-LICENSES.md,README.md,PRIVACY.md $out
+& $csc /nologo /target:exe /platform:x64 /reference:System.Net.Http.dll,System.IO.Compression.dll,System.IO.Compression.FileSystem.dll /resource:src\models.txt,weights /main:Checks /out:out\Checks.exe tests\Checks.cs src\ModelStore.cs packaging\Setup.cs
+if($LASTEXITCODE){throw 'Test compilation failed'}
+& out\Checks.exe
+if($LASTEXITCODE){throw 'Model checks failed'}
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$zip="$base\out\runtime-$([guid]::NewGuid()).zip"
+[IO.Compression.ZipFile]::CreateFromDirectory($out,$zip,[IO.Compression.CompressionLevel]::Fastest,$false)
+(Get-FileHash $zip).Hash | Set-Content out/payload.sha256 -Encoding ascii
+& $csc /nologo /platform:x64 /target:winexe /optimize+ /reference:System.IO.Compression.dll,System.IO.Compression.FileSystem.dll "/resource:$zip,payload" /resource:out\payload.sha256,digest /out:out\BenshiSetup.exe packaging\Setup.cs
+if($LASTEXITCODE){throw 'Installer compilation failed'}
+& ./tests/clean.ps1
