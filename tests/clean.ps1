@@ -11,6 +11,8 @@ try{
     if($LASTEXITCODE){throw 'Bundled CPU engine or Japanese dictionary failed'}
     & .\python\python.exe -I -B -c "import numpy,sherpa_onnx;assert numpy.__version__=='2.5.5'"
     if($LASTEXITCODE){throw 'Bundled speech runtime failed'}
+    & .\python\python.exe -I -B "$PSScriptRoot\second_ear_test.py"
+    if($LASTEXITCODE){throw 'Qwen retry tests failed'}
     & .\whisper\Release\whisper-cli.exe -h *> ../whisper-help.log
     if($LASTEXITCODE){throw 'Whisper failed'}
     & .\media\bin\ffmpeg.exe -nostdin -v error -f lavfi -i 'anullsrc=r=16000:cl=mono' -t 1 sample.wav
