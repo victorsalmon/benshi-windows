@@ -13,6 +13,8 @@ try{
     if($LASTEXITCODE){throw 'Bundled speech runtime failed'}
     & .\python\python.exe -I -B "$PSScriptRoot\second_ear_test.py"
     if($LASTEXITCODE){throw 'Qwen retry tests failed'}
+    & .\python\python.exe -I -B "$PSScriptRoot\separate_test.py"
+    if($LASTEXITCODE){throw 'Voice separation tests failed'}
     & .\whisper\Release\whisper-cli.exe -h *> ../whisper-help.log
     if($LASTEXITCODE){throw 'Whisper failed'}
     & .\media\bin\ffmpeg.exe -nostdin -v error -f lavfi -i 'anullsrc=r=16000:cl=mono' -t 1 sample.wav

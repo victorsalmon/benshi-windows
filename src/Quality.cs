@@ -178,7 +178,7 @@ sealed partial class Benshi {
                         f.Controls.Clear();
                         label.Dispose(); bar.Dispose(); shared.Dispose(); picker.Dispose();
                         return true;
-                    } else MessageBox.Show("Saved in "+output+Environment.NewLine+"Use a subtitle editor to adjust wording, line breaks and timing.");
+                    } else MessageBox.Show("Saved in "+output+Environment.NewLine+"Check voices.en.srt and voices.ja.srt if present for possible overlapping dialogue. Review timing in a subtitle editor.");
                 }
                 return false;
             } finally {if(job!=IntPtr.Zero) CloseHandle(job);}

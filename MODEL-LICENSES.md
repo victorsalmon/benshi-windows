@@ -8,3 +8,5 @@ These are separate downloads. Review the upstream licence and usage conditions f
 - [Hy-MT2 30B A3B](https://huggingface.co/chaos700/Hy-MT2-30B-A3B-GGUF)
 
 See src/models.txt for files, byte counts and hashes.
+- [Spleeter 2 stems](https://huggingface.co/csukuangfj/sherpa-onnx-spleeter-2stems) for vocal isolation. See [Deezer Spleeter](https://github.com/deezer/spleeter).
+- [MossFormer2 SS 16K ONNX](https://huggingface.co/iazShadow/mossformer2-ss-16k-onnx) for speech separation. See [original model](https://huggingface.co/alibabasglab/MossFormer2_SS_16K).

@@ -30,7 +30,7 @@ internal static class Setup {
         Application.EnableVisualStyles();
         var form=new Form{Text="Install Benshi for Windows",Width=610,Height=265,StartPosition=FormStartPosition.CenterScreen};
         var body=new FlowLayoutPanel{Dock=DockStyle.Fill,Padding=new Padding(18),FlowDirection=FlowDirection.TopDown,AutoScroll=true,WrapContents=false};
-        var text=new Label{Width=530,Height=65,Text="Choose a parent folder. A new Benshi folder will hold the app and its dependencies (about 700 MB). Models are selected in the app and require another 35.4 GB off C:."};
+        var text=new Label{Width=530,Height=65,Text="Choose a parent folder. A new Benshi folder will hold the app and its dependencies (about 700 MB). Models are selected in the app and require another 35.7 GB off C:."};
         var install=new Button{Text="Choose folder and install…",AutoSize=true};
         var status=new Label{Width=530,Height=75};
         bool busy=false;

@@ -10,12 +10,13 @@ function fixture(t) {
   t.after(()=>fs.rmSync(folder,{recursive:true,force:true}));
   return folder;
 }
-test('16 kHz 16-bit mono uses the largest passage, not the source file size',()=>{
+test('scratch estimate includes stereo isolation',()=>{
   assert.throws(()=>estimate(5400,[200,100]),/Invalid/);
   assert.throws(()=>estimate(NaN),/Invalid/);
-  assert.equal(estimate(5400).wav,124*32000+4096);
-  assert.equal(estimate(118,[17000,29000,81000,96000]).wav,52000*32+4096);
-  assert.equal(estimate(120,[90000,135000]).wav,90000*32+4096);
+  assert.equal(estimate(10).wav,10*176400+4096);
+  assert.equal(estimate(5400).wav,29.5*176400+4096);
+  assert.equal(estimate(118,[17000,29000,81000,96000]).wav,29.5*176400+4096);
+  assert.equal(estimate(120,[90000,135000]).wav,29.5*176400+4096);
 });
 test('free space includes a reserve and a stage can fail after the initial check',()=>{
   const {required,peak}=estimate(3600);

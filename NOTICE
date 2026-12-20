@@ -13,3 +13,4 @@ Whisper.cpp (MIT) https://github.com/ggml-org/whisper.cpp/tree/v1.8.3
 FFmpeg LGPL build from https://github.com/FFmpeg-Builds/FFmpeg-Builds
 See media/LICENSE.txt and packaging/runtime.ps1 for the exact build.
 Model licences are separate. No model weights are included.
+ONNX Runtime (MIT), flatbuffers, packaging and protobuf. See their site-packages distribution notices.

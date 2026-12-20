@@ -17,7 +17,7 @@ sealed partial class Benshi {
         var status=new Label{Width=620,Height=68,AutoEllipsis=true};
         try{status.Text="Ready   •   "+ModelStore.Active();}catch(IOException e){status.Text=e.Message;}
         body.Controls.Add(new Label{Text="Benshi   /   Restoration",AutoSize=true,Font=new Font("Georgia",20)});
-        body.Controls.Add(new Label{Text="Japanese audio to Japanese and English draft subtitles. Check every line.\nModels need 35.4 GB on a drive other than C:. Film processing stays on your PC.",Width=620,Height=60});
+        body.Controls.Add(new Label{Text="Japanese audio to Japanese and English draft subtitles. Check every line.\nModels need 35.7 GB on a drive other than C:. Film processing stays on your PC.",Width=620,Height=60});
         body.Controls.Add(buttons);
         body.Controls.Add(status);
         var links=new LinkLabel{Text="Setup help and volunteer feedback",AutoSize=true};
@@ -32,7 +32,7 @@ sealed partial class Benshi {
             using(var dialog=new FolderBrowserDialog{Description="Choose a dedicated model folder on a fixed drive other than C:. Select the same folder to resume."}){
                 if(dialog.ShowDialog(this)!=DialogResult.OK)return;
                 string folder=dialog.SelectedPath;
-                if(MessageBox.Show(this,"Download and verify up to 35.4 GB of model files from Hugging Face in "+folder+"? Existing matching files will be reused. See MODEL-LICENSES.md for separate model terms.","Benshi",MessageBoxButtons.OKCancel)!=DialogResult.OK)return;
+                if(MessageBox.Show(this,"Download and verify up to 35.7 GB of model files from Hugging Face in "+folder+"? Existing matching files will be reused. See MODEL-LICENSES.md for separate model terms.","Benshi",MessageBoxButtons.OKCancel)!=DialogResult.OK)return;
                 setup.Enabled=film.Enabled=false;cancel.Enabled=true;
                 pending=new System.Threading.CancellationTokenSource();
                 status.Text="Checking free space…";

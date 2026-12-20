@@ -8,3 +8,6 @@ thieunv-asilla/sherpa-onnx-qwen3-asr-1.7B-int8|tokenizer/vocab.json|qwen-asr/tok
 thieunv-asilla/sherpa-onnx-qwen3-asr-1.7B-int8|tokenizer/merges.txt|qwen-asr/tokenizer/merges.txt|1671853|8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5
 thieunv-asilla/sherpa-onnx-qwen3-asr-1.7B-int8|tokenizer/tokenizer_config.json|qwen-asr/tokenizer/tokenizer_config.json|12487|4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c
 bartowski/Qwen2.5-14B-Instruct-GGUF|Qwen2.5-14B-Instruct-Q5_K_M.gguf|Qwen2.5-14B-Instruct-Q5_K_M.gguf|10508873856|48ad2dafedac636f62847f5338c356cd21f5cfa6b1e2c885360cb10c890b8cb2
+csukuangfj/sherpa-onnx-spleeter-2stems|vocals.onnx|vocals.onnx|39318336|bdc16ab6bf6117ddd4842c19e80e40e2be188fc555295064d424616b0224ac97
+csukuangfj/sherpa-onnx-spleeter-2stems|accompaniment.onnx|accompaniment.onnx|39318343|671ace17acd3720674a2bc14de32ac6292453dec20d9eb0ba4255d4ad8e3d8c0
+iazShadow/mossformer2-ss-16k-onnx|mossformer2_ss_16k.onnx|mossformer2_ss_16k.onnx|228294331|4eee2e8b4bbff1f2af598755a9743b177f5852743abf3b7c0e807948df59e7ff

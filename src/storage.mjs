@@ -9,9 +9,9 @@ const MiB=1024**2;
 const guard=128*MiB;
 const defaults=[65536,131072,196608,262144,393216];
 const labels=['Transcribe Japanese','Check Japanese and names','Translate to English','Verify meaning','Export subtitles and review'];
-export const models={RESTORE:specialists.HY30.bytes+10508873856+2404222421,HY30:specialists.HY30.bytes,CAT7:specialists.CAT7.bytes,HY7:specialists.HY7.bytes,Q5_K_M:10508873856,Q6_K:26883306816,Q8_0:34817719616};
+export const models={RESTORE:specialists.HY30.bytes+10508873856+2404222421+306931010,HY30:specialists.HY30.bytes,CAT7:specialists.CAT7.bytes,HY7:specialists.HY7.bytes,Q5_K_M:10508873856,Q6_K:26883306816,Q8_0:34817719616};
 export const whisperSize=1081140203;
-const profile=()=>path.join(process.env.LOCALAPPDATA || os.homedir(),'Benshi','storage-v1.json');
+const profile=()=>path.join(process.env.LOCALAPPDATA || os.homedir(),'Benshi','storage-v2.json');
 const machine=()=>os.hostname()+' '+os.cpus()[0].model;
 export function cached(location=profile()) {
   try {
@@ -45,7 +45,7 @@ export function estimate(seconds,cuts=[],sample=null) {
   const times=[0,...cuts.map(x=>x/1000).filter(x=>x<seconds),seconds];
   let longest=0;
   for(let i=1;i<times.length;i++) longest=Math.max(longest,times[i]-times[i-1]);
-  const wav=Math.ceil(Math.min(124,longest)*32000)+4096;
+  const wav=Math.ceil(Math.max(Math.min(124,longest)*32000,Math.min(29.5,longest)*176400))+4096;
   let last=0;
   const stages=defaults.map((base,i)=>{
     const scaled=sample ? sample.bytes[i]*seconds/sample.seconds : base*seconds/120;
@@ -67,7 +67,7 @@ export function check(folder,need,stage,free=available(folder)) {
 export function occupied(folder) {
   return fs.readdirSync(folder,{withFileTypes:true}).reduce((sum,entry)=>
     sum+(entry.isDirectory() && entry.name==='checkpoints'?occupied(path.join(folder,entry.name)):
-      entry.isFile() && entry.name!=='audio.wav'?fs.statSync(path.join(folder,entry.name)).size:0),0);
+      entry.isFile() && !['audio.wav','voices.wav','second.wav'].includes(entry.name)?fs.statSync(path.join(folder,entry.name)).size:0),0);
 }
 export function storagePlan(folder,seconds,cuts,quant) {
   const plan=estimate(seconds,cuts,cached());
@@ -107,7 +107,7 @@ export function preview(film,quant) {
     'Kept at finish      '+size(plan.stages[4]),
     'Estimated peak      '+size(plan.peak)+'     Margin      25% plus 128 MiB','',
     quant?'Existing Whisper and '+quant+' models occupy '+size((process.env.ASR==="fp16"?3095033483:whisperSize)+models[quant])+'.':'Existing Whisper and translation models occupy 8.4 to 35.4 GiB, depending on model.',
-    ...(quant==='RESTORE'?['Restoration compares Whisper and Qwen speech, then Qwen 14B and Hy-MT2 30B translations. Review both before release.']:[]),
+    ...(quant==='RESTORE'?['Restoration compares Whisper and Qwen speech, then Qwen 14B and Hy-MT2 30B translations. Review the separate vocal and overlapping voice suggestions before release.']:[]),
     'Saved after each audio segment and translation pass. Reopen the same file and models to resume.',
     'The film and installed models are excluded from extra space.',
     'Dialogue density and the number of cuts affect these estimates.',

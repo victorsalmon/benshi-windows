@@ -27,7 +27,33 @@ const qwen=local('Qwen2.5-14B-Instruct-Q5_K_M.gguf');
 const ear=local('qwen-asr');
 const python=path.resolve('python/python.exe');
 const speechFiles=['conv_frontend.onnx','encoder.int8.onnx','decoder.int8.onnx','tokenizer/vocab.json','tokenizer/merges.txt','tokenizer/tokenizer_config.json'];
+import {voiceCandidates,voiceTrack} from './voices.mjs';
+const separated=[];
 const blocks=[];
+const stems=['vocals.onnx','accompaniment.onnx','mossformer2_ss_16k.onnx'];
+async function recoverVoices(parts){
+  for(const [i,b] of parts.entries()){
+    // Keep large model retries resumable even in long speech passages.
+    for(let start=b.start;start<b.end;start+=28000){
+      const end=Math.min(start+28000,b.end);
+      const from=Math.max(b.start,start-750),to=Math.min(b.end,end+750);
+      progress(28+4*start/(seconds*1000),'Separating voices at '+Math.floor(start/1000)+'s');
+      const rows=await log.unit('voices-'+i+'-'+start,{from,to},()=>{
+        const wav=file('voices.wav');
+        plan.before(0,Math.ceil((to-from)*176.4)+4096);
+        try{
+          execFileSync(path.resolve('media/bin/ffmpeg.exe'),['-nostdin','-loglevel','error','-y','-ss',String(from/1000),'-i',FILM,
+            '-t',String((to-from)/1000),'-map','0:a:0','-ar','44100','-ac','2','-c:a','pcm_s16le',wav]);
+          const data=execFileSync(python,['-I','-B','separate.py',MODEL_HOME,wav,String(cores()),'run'],{encoding:'utf8',windowsHide:true});
+          return JSON.parse(data).map(r=>({...r,start:from+r.start,end:Math.min(to,from+r.end)}))
+            .filter(r=>r.start<r.end&&(r.start+r.end)/2>=start&&(r.start+r.end)/2<end);
+        }finally{fs.rmSync(wav,{force:true});}
+      });
+      separated.push(...rows);
+      save('voice-readings.json',separated);
+    }
+  }
+}
 async function secondEar(i,bounds){
   const result=await log.unit('hear-'+i,bounds,()=>{
     const wav=file('second.wav');
@@ -140,6 +166,10 @@ async function run() {
   if((restoring||listen) && MODE!=='benchmark'){
     if(!fs.existsSync(python))throw Error('Reinstall Benshi to restore the speech runtime.');
     extra.push(await fingerprint('second-ear.py'));
+    if(restoring&&!listen){
+      extra.push(await fingerprint('separate.py'),await fingerprint('voices.mjs'));
+      for(const name of stems)extra.push(await fingerprint(local(name)));
+    }
     for(const name of speechFiles)extra.push(await fingerprint(path.join(ear,name)));
   }
   if(restoring)extra.push('selective-v2',await fingerprint('speech.mjs'),'speech-review-v2',await fingerprint('context.mjs'),await fingerprint('guardrails.mjs'),await fingerprint('windows.mjs'),await fingerprint('restoration.mjs'),await fingerprint('patterns.json'),await fingerprint('passage-review.mjs'),await fingerprint(qwen));
@@ -159,7 +189,9 @@ async function run() {
     });
     save('recognition-comparison.json',rows);
     if(MODE!=='benchmark'){
-      await retrySpeech(rows,ranges,w=>decode(w.start,w.end,'retry',null,true),log,save,progress);
+      await recoverVoices(ranges);
+      await retrySpeech(rows,ranges,w=>decode(w.start,w.end,'retry',null,true),log,save,
+        (p,msg)=>progress(32+Math.max(0,p-28)*3/7,msg));
     }
     if(rows.length)save('reconciled.ja.srt',writeSrt(rows,'ja'));
   }
@@ -228,6 +260,21 @@ async function run() {
       try{
         await directTranslation({id:'HY30',windows,rows,model:specialist,cores,log,save,plan,progress,restoring});
         const original=restorationReview(rows,save,groups);
+        if(separated.length){
+          const suggestions=voiceCandidates(separated,original,blocks);
+          if(suggestions.length){
+            await directTranslation({id:'HY30',windows:suggestions.map(t=>({group:[t]})),rows:suggestions,
+              model:specialist,cores,log:{unit:(key,...args)=>log.unit('voices-'+key,...args)},plan,
+              progress:(_,msg)=>progress(98,'Voice review · '+msg),restoring:true,save:null});
+          }
+          save('voice-review.json',suggestions);
+          const track=voiceTrack(suggestions.filter(t=>t.english&&t.english!=='[unclear]'));
+          if(track.length){
+            save('voices.en.srt',writeSrt(track,'selected'));
+            save('voices.ja.srt',writeSrt(track,'ja'));
+          }
+          progress(98,'Separated voice suggestions for review: '+suggestions.length);
+        }
         if(MODE==='full'){
           const found=[];
           const parts=passages(Math.ceil(seconds*1000),cuts);

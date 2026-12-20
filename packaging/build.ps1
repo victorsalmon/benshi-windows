@@ -7,7 +7,7 @@ $out="$base\out\app"
 & $csc /nologo /target:winexe /optimize+ /platform:x64 /reference:System.Net.Http.dll /resource:src\models.txt,weights /out:out\app\Benshi.exe (Get-ChildItem src/*.cs).FullName
 if($LASTEXITCODE){throw 'App compilation failed'}
 Get-ChildItem src -Filter '*.mjs'|Where-Object Name -notlike '*.test.mjs'|Copy-Item -Destination $out
-Copy-Item src/patterns.json,src/second-ear.py,LICENSE,NOTICE,MODEL-LICENSES.md,README.md,PRIVACY.md $out
+Copy-Item src/patterns.json,src/second-ear.py,src/separate.py,LICENSE,NOTICE,MODEL-LICENSES.md,README.md,PRIVACY.md $out
 & $csc /nologo /target:exe /platform:x64 /reference:System.Net.Http.dll,System.IO.Compression.dll,System.IO.Compression.FileSystem.dll /resource:src\models.txt,weights /main:Checks /out:out\Checks.exe tests\Checks.cs src\ModelStore.cs packaging\Setup.cs
 if($LASTEXITCODE){throw 'Test compilation failed'}
 & out\Checks.exe

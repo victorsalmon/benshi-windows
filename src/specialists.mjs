@@ -54,11 +54,11 @@ export async function directTranslation({id,windows,rows,model,cores,log,save,pl
       const lines=group.map(r=>r.ja);
       const english=await log.unit('direct-'+i,lines,()=>translateBlock(lines,id,generate));
       group.forEach((r,j)=>r.english=r.possibleLoop?'[unclear]':cleanTranslation(english[j])||'[unclear]');
-      save('partial.en.srt',writeSrt(rows.filter(r=>r.english),'english'));
+      save?.('partial.en.srt',writeSrt(rows.filter(r=>r.english),'english'));
     }
     plan?.capture(2);
     plan?.capture(3);
     plan?.before(4);
-    save(restoring?'hy.en.srt':'film.en.srt',writeSrt(rows,'english'));
+    save?.(restoring?'hy.en.srt':'film.en.srt',writeSrt(rows,'english'));
   }finally{await context?.dispose();}
 }

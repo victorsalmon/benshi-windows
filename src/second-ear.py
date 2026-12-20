@@ -64,6 +64,15 @@ if __name__ == '__main__':
         decoder=str(root / 'decoder.int8.onnx'),
         tokenizer=str(root / 'tokenizer'), provider='cpu',
         num_threads=min(8, int(sys.argv[3])), max_total_len=1024, max_new_tokens=TOKEN_LIMIT)
+    if sys.argv[2] == '-':
+        import io
+        with np.load(io.BytesIO(sys.stdin.buffer.read()), allow_pickle=False) as clips:
+            result = []
+            for key in clips.files:
+                samples = clips[key]
+                result.append(' '.join(r['text'] for r in hear(0, len(samples))))
+        print(json.dumps(result))
+        sys.exit(0)
     with wave.open(sys.argv[2], 'rb') as stream:
         assert (stream.getframerate(), stream.getnchannels(), stream.getsampwidth()) == (16000, 1, 2)
         samples = np.frombuffer(stream.readframes(stream.getnframes()), dtype='<i2').astype('float32') / 32768
