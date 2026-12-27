@@ -7,11 +7,13 @@ param(
 $ErrorActionPreference='Stop'
 Set-Location "$PSScriptRoot/.."
 . ./packaging/retention.ps1
-Assert-BenshiOutput
+$lease=Enter-BenshiBuild
+try {
 $base=(Get-Location).Path
 $tool=Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\makeappx.exe" |Sort-Object FullName|Select-Object -Last 1
 if(!$tool){throw 'Install the Windows SDK with MakeAppx'}
-$stage=New-BenshiStage Store
+$candidate=New-BenshiStage Store
+$stage=(New-Item -ItemType Directory -Path "$candidate\package").FullName
 New-Item -ItemType Directory "$stage\Assets"|Out-Null
 Copy-Item -LiteralPath "$base\out\app" -Destination "$stage\Benshi" -Recurse
 Add-Type -AssemblyName System.Drawing
@@ -47,8 +49,10 @@ $Version=[version]$Version
  <Capabilities><rescap:Capability Name="runFullTrust"/></Capabilities>
 </Package>
 "@|Set-Content "$stage\AppxManifest.xml" -Encoding utf8
-& $tool.FullName pack /d $stage /p "$base\out\Benshi.msix" /o /l *> "$base\.cache\makeappx.log"
+& $tool.FullName pack /d $stage /p "$candidate\Benshi.msix" /l *> "$base\.cache\makeappx.log"
 if($LASTEXITCODE){Get-Content .cache/makeappx.log -Tail 8;throw 'MSIX validation failed'}
+Install-BenshiBuild -Stage $candidate -Kind Store
 Get-FileHash out/Benshi.msix
 
-Remove-BenshiTestStage -Path $stage
+Remove-BenshiTestStage -Path $candidate
+} finally { $lease.Dispose() }

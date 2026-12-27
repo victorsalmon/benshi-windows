@@ -35,4 +35,8 @@ Benshi source is Apache-2.0, copyright Victor Salmon. Third-party tools and mode
 
 ## Local build retention
 
-A successful installer smoke test promotes the new installer and payload digest. Only the single previous runtime archive matching the prior digest can be retired. Unknown or ambiguous ZIPs stay in place. Successful clean-install and Store checks remove only the generated stage for that run. Inspect failed staging directories before recovery. Keep the current installer, Store package, payload and application runtime together.
+Use PowerShell 7.3 or newer on Windows. The installer and Store packaging scripts share an exclusive lock. A successful installer smoke check promotes `out/BenshiSetup.exe`, `out/payload.sha256` and `out/runtime-current.zip` together. MakeAppx packs into a private stage before promoting `out/Benshi.msix`. Each changed package keeps one previous verified set in `out/.previous-Installer` or `out/.previous-Store`. Identical rebuilds leave that fallback intact. Failed builds may leave a private stage in `.cache` for manual recovery.
+
+The first replacement of a complete pre-policy set keeps verified copies under `out/.legacy-Installer` or `out/.legacy-Store`, outside rotation. The original uniquely matched runtime ZIP stays in place. Incomplete or ambiguous sets require manual review. Keep the hidden receipt files with the corresponding packages. A modified receipt or package, links, unexpected previous files and pins block rotation. Put `.pin` or `.keep` in `out` or a previous slot, or append either extension to a package filename, before starting a build to hold its output. Keep signed release assets outside this local build tree.
+
+Run `pwsh -NoProfile -File tests/retention.ps1` for isolated offline fixtures.

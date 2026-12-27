@@ -1,7 +1,8 @@
 $ErrorActionPreference='Stop'
 Set-Location "$PSScriptRoot/.."
 . ./packaging/retention.ps1
-Assert-BenshiOutput
+$lease=Enter-BenshiBuild
+try {
 $base=(Get-Location).Path
 if(!(Test-Path 'out/app')){& ./packaging/runtime.ps1}
 $csc="$env:windir\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
@@ -15,15 +16,13 @@ if($LASTEXITCODE){throw 'Test compilation failed'}
 & out\Checks.exe
 if($LASTEXITCODE){throw 'Model checks failed'}
 Add-Type -AssemblyName System.IO.Compression.FileSystem
-$oldHash=if(Test-Path -LiteralPath out/payload.sha256){(Get-Content out/payload.sha256 -Raw).Trim()}
-$zip="$base\out\runtime-$([guid]::NewGuid()).zip"
-[IO.Compression.ZipFile]::CreateFromDirectory($out,$zip,[IO.Compression.CompressionLevel]::Fastest,$false)
 $stage=New-BenshiStage Installer
+$zip="$stage\runtime-current.zip"
+[IO.Compression.ZipFile]::CreateFromDirectory($out,$zip,[IO.Compression.CompressionLevel]::Fastest,$false)
 (Get-FileHash -LiteralPath $zip).Hash | Set-Content -LiteralPath "$stage/payload.sha256" -Encoding ascii
 & $csc /nologo /platform:x64 /target:winexe /optimize+ /reference:System.IO.Compression.dll,System.IO.Compression.FileSystem.dll "/resource:$zip,payload" "/resource:$stage\payload.sha256,digest" "/out:$stage\BenshiSetup.exe" packaging\Setup.cs
 if($LASTEXITCODE){throw 'Installer compilation failed'}
 & ./tests/clean.ps1 -Installer "$stage\BenshiSetup.exe"
-Install-BenshiBuild -Stage $stage
+Install-BenshiBuild -Stage $stage -Kind Installer
 Remove-BenshiTestStage -Path $stage
-
-Remove-BenshiPreviousPayload -OldHash $oldHash -NewZip $zip
+} finally { $lease.Dispose() }
