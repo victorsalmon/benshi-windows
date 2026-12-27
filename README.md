@@ -32,3 +32,7 @@ npm test
 The installer build verifies pinned downloads, compiles the application and tests extraction to a new folder with system-only PATH. It does not start a GUI or download film models. The MSIX uses a development identity by default. See [signing](SIGNING.md) before distributing. Builds are unsigned unless signed in a separate release process. If an archive expires, update its URL and digest together through code review.
 
 Benshi source is Apache-2.0, copyright Victor Salmon. Third-party tools and models retain their own licences. See NOTICE and LICENSE.
+
+## Local build retention
+
+A successful installer smoke test promotes the new installer and payload digest. Only the single previous runtime archive matching the prior digest can be retired. Unknown or ambiguous ZIPs stay in place. Successful clean-install and Store checks remove only the generated stage for that run. Inspect failed staging directories before recovery. Keep the current installer, Store package, payload and application runtime together.

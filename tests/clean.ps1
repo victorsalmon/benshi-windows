@@ -1,7 +1,11 @@
+param([string]$Installer='out\BenshiSetup.exe')
 $ErrorActionPreference='Stop'
 Set-Location "$PSScriptRoot/.."
+. ./packaging/retention.ps1
+Assert-BenshiOutput
 $dest=Join-Path (Get-Location) ('.cache\Fresh install '+[guid]::NewGuid().ToString('N').Substring(0,8))
-& .\out\Checks.exe out\BenshiSetup.exe $dest
+if(Test-Path -LiteralPath $dest){throw 'Test stage exists'}
+& .\out\Checks.exe $Installer $dest
 if($LASTEXITCODE){throw 'Installer extraction test failed'}
 $old=$env:Path
 Push-Location $dest
@@ -24,3 +28,5 @@ try{
     Write-Output 'Clean folder smoke checks passed with system-only PATH'
 }finally{$env:Path=$old;Pop-Location}
 
+
+Remove-BenshiTestStage -Path $dest
